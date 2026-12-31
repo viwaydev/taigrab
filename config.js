@@ -1,0 +1,15 @@
+// CHỈ CẦN SỬA FILE NÀY. Trang công khai: ai mở cũng thấy các thông tin dưới đây.
+// Để trống bin hoặc soTaiKhoan thì ẩn phần tip, trống soDienThoai thì ẩn liên hệ, trống nhacNen thì ẩn nút nhạc.
+const CAU_HINH = {
+  ten: "Tài",
+  nganHang: "",
+  bin: "",       // mã BIN 6 số của ngân hàng
+  soTaiKhoan: "",
+  chuTaiKhoan: "",
+  soDienThoai: "", // dùng cho nút gọi, Zalo, WhatsApp. Để "" thì ẩn cả phần liên hệ
+  noiDung: "Tip tai xe Tai", // không dấu
+  mucTip: [10000, 20000, 50000, 0], // 0 = khách tự nhập số tiền
+  // File nhạc nền tự phát lặp lại khi mở trang (để cùng thư mục với index.html). amLuong từ 0 đến 1
+  nhacNen: "",
+  amLuong: 0.6,
+};

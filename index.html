@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Cảm ơn bạn nha</title>
+<meta name="description" content="Lời cảm ơn từ tài xế của bạn.">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#06301d">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fira+Sans+Extra+Condensed:wght@800&family=Shantell+Sans:wght@500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css?v=5">
+</head>
+<body>
+<script>document.body.className = "chon"</script>
+
+<!-- Máy in: luôn nằm trên cùng nên nút nhạc và nút đổi tiếng lúc nào cũng bấm được -->
+<div class="may-in">
+  <div class="phim">
+    <button id="doi-tieng" type="button"></button>
+    <button id="nut-nhac" class="nhac" type="button" aria-pressed="false"></button>
+  </div>
+  <audio id="nhac-nen" loop preload="auto" playsinline></audio>
+  <div class="khe"></div>
+</div>
+
+<div id="cuon">
+<header class="giay">
+  <h1 id="tieu-de" tabindex="-1">Xong đơn rồi,
+cảm ơn bạn nha!</h1>
+  <div id="tieng"></div>
+  <p id="loi-chao"></p>
+  <svg id="canh" class="canh" viewBox="0 0 400 252" role="img" aria-label="">
+    <!-- nắng từ bên phải: mặt phải sáng, mặt trái và mặt dưới tối -->
+    <circle cx="312" cy="96" r="66" fill="#ff8a1f"/>
+    <!-- nhà ống -->
+    <path d="M0 226V92h12v134z" fill="#a5dcb9"/><path d="M12 92h40v134H12z" fill="#d8f2e1"/>
+    <path d="M52 226V54h12v172z" fill="#a5dcb9"/><path d="M64 54h36v172H64z" fill="#d8f2e1"/><path d="M60 54h44v-7H60z" fill="#7cc99a"/>
+    <path d="M100 226V116h10v110z" fill="#a5dcb9"/><path d="M110 116h66v110h-66z" fill="#e9f8ee"/><path d="M96 116 142 98l38 18z" fill="#7cc99a"/>
+    <path d="M300 226v-92h10v92z" fill="#a5dcb9"/><path d="M310 134h34v92h-34z" fill="#d8f2e1"/>
+    <path d="M344 226V74h12v152z" fill="#a5dcb9"/><path d="M356 74h44v152h-44z" fill="#e9f8ee"/><path d="M340 74h60v-7h-60z" fill="#7cc99a"/>
+    <path d="M20 104h10v18H20zM36 104h10v18H36zM20 136h10v18H20zM36 136h10v18H36zM72 66h20v16H72zM72 96h20v16H72zM72 126h20v16H72zM318 146h18v16h-18zM366 88h22v16h-22zM366 120h22v16h-22zM366 152h22v16h-22z" fill="#7cc99a"/>
+    <path d="M70 84h26M70 114h26M70 144h26M362 106h30M362 138h30M362 170h30" stroke="#45ad70" stroke-width="3"/>
+    <!-- cột điện, dây điện -->
+    <path d="M346 226V22M330 34h32M334 46h24" stroke="#06301d" stroke-width="4" fill="none"/>
+    <path d="M0 24q170 34 332 10M0 34q170 38 335 12M360 34q22 6 40 4M358 46q22 6 42 4" stroke="#06301d" stroke-width="1.6" fill="none"/>
+    <!-- mặt đường -->
+    <path d="M0 224h400v28H0z" fill="#06301d"/>
+    <path class="vach" d="M-80 240H500" stroke="#fff" stroke-width="4" stroke-dasharray="26 14" fill="none"/>
+    <g class="not" fill="#d10f58"><path class="n1" d="M196 20v-16l14-4v15a5 4 0 1 1-3-4V6l-8 2v13a5 4 0 1 1-3-1z"/><path class="n2" d="M222 34V16l3-1q1 6 7 9l-1 3q-4-1-6-4v12a5 4 0 1 1-3-1z"/></g>
+    <g id="di" class="di">
+    <path d="M58 229q60-5 128-5t112 5q-60 5-120 5T58 229z" fill="#031a10"/>
+    <g fill="#cfded6"><circle class="khoi k1" cx="70" cy="204" r="7"/><circle class="khoi k2" cx="70" cy="204" r="7"/><circle class="khoi k3" cx="70" cy="204" r="7"/></g>
+    <g fill="#d10f58"><path class="tim t1" d="M105 40q-12-8-12-15 0-6 6-6 5 0 6 5 1-5 6-5 6 0 6 6 0 7-12 15z"/><path class="tim t2" d="M105 40q-12-8-12-15 0-6 6-6 5 0 6 5 1-5 6-5 6 0 6 6 0 7-12 15z"/><path class="tim t3" d="M105 40q-12-8-12-15 0-6 6-6 5 0 6 5 1-5 6-5 6 0 6 6 0 7-12 15z"/></g>
+    <g id="boc">
+      <g class="banh" style="transform-origin:122px 197px"><circle cx="122" cy="197" r="29" fill="#123f2b"/><circle cx="122" cy="197" r="19" fill="#cfded6"/><path d="M122 180v34M107 188l30 18M107 206l30-18" stroke="#5f7f70" stroke-width="4"/><circle cx="122" cy="197" r="6" fill="#123f2b"/></g>
+      <g class="banh" style="transform-origin:276px 197px"><circle cx="276" cy="197" r="29" fill="#123f2b"/><circle cx="276" cy="197" r="19" fill="#cfded6"/><path d="M276 180v34M261 188l30 18M261 206l30-18" stroke="#5f7f70" stroke-width="4"/><circle cx="276" cy="197" r="6" fill="#123f2b"/></g>
+      <g class="xe">
+      <!-- càng trước, chắn bùn -->
+      <path d="M277 197 256 138" stroke="#123f2b" stroke-width="7" stroke-linecap="round"/><path d="M279 194 260 140" stroke="#93ada0" stroke-width="2.5" stroke-linecap="round"/>
+      <path d="M243 190q0-32 33-34 20 0 29 18-14-6-27-4-18 3-24 20z" fill="#262c2e"/><path d="M262 159q26-8 43 15-14-10-43-15z" fill="#56626a"/>
+      <!-- máy, ống xả -->
+      <path d="M118 172h52l10 22-14 10h-34l-18-8z" fill="#2f5b47"/><path d="M118 172h52l4 9h-54z" fill="#123f2b"/>
+      <path d="M168 200h-34l-14 6" stroke="#5f7f70" stroke-width="5" fill="none" stroke-linecap="round" stroke-linejoin="round"/><path d="M130 199l-50 2q-5 6 1 11l50-3z" fill="#b4c9be"/><path d="M80 207l51-3v5l-50 3q-3-2-1-5z" fill="#5f7f70"/>
+      <!-- thân sau -->
+      <path d="M78 134h100l14 48h34v14h-48q-14 0-20-10-10-16-30-18-24 0-36-6-14-8-14-28z" fill="#262c2e"/>
+      <path d="M80 146q30 16 60 14 22 0 34 24 4 8 14 8h38v4h-48q-14 0-20-10-10-16-30-18-24 0-36-6-10-6-12-16z" fill="#0f1314"/>
+      <path d="M100 141h70l4 8h-60q-10 0-14-8z" fill="#56626a"/>
+      <path d="M78 134l-6 3q-2 9 6 14z" fill="#ff8a1f"/><path d="M78 154l-12 16 12 4 6-12z" fill="#123f2b"/>
+      <!-- yên -->
+      <path d="M80 134q0-9 12-9h40l10 5h36q8 1 6 8H84q-4 0-4-4z" fill="#123f2b"/><path d="M92 125h40l10 5h36" stroke="#5f7f70" stroke-width="2.5" fill="none"/>
+      <!-- yếm trước -->
+      <path d="M222 196l2-14q12-2 13-14l5-46q2-12 14-12 9 2 10 12l-4 36q-3 30-20 38z" fill="#262c2e"/>
+      <path d="M222 196l2-14q12-2 13-14l5-46q1-9 8-11-3 6-4 17l-4 42q-3 22-20 26z" fill="#0f1314"/>
+      <path d="M262 116q5 2 4 8l-4 32q-2 18-9 28 4-20 6-40z" fill="#56626a"/>
+      <!-- đầu xe, đèn, gương -->
+      <path d="M252 98 246 70" stroke="#123f2b" stroke-width="2.5"/><path d="M239 60q8-5 13 1l1 9q-7 4-12-1z" fill="#123f2b"/>
+      <path d="M240 104q4-10 18-9 14 2 15 14 0 9-10 9h-16q-10-4-7-14z" fill="#262c2e"/><path d="M240 104q-1 10 7 14h16q5 0 8-4-18 2-31-10z" fill="#0f1314"/>
+      <path d="M264 98q10 3 9 13-1 5-7 5-5-8-2-18z" fill="#fff3c4"/>
+      <!-- thùng giao hàng -->
+      <path d="M72 124h72v5H72z" fill="#123f2b"/>
+      <path d="M66 58h78v66H66z" fill="#ffc21a"/><path d="M66 58h15v66H66z" fill="#dc9400"/><path d="M66 116h78v8H66z" fill="#dc9400"/>
+      <path d="M66 100h78v6H66z" fill="#fff"/><path d="M66 100h15v6H66z" fill="#cfded6"/>
+      <path d="M112 95q-15-10-15-19 0-7 7-7 6 0 8 6 2-6 8-6 7 0 7 7 0 9-15 19z" fill="#d10f58"/>
+      <path d="M61 46h88v13H61z" fill="#ffd95a"/><path d="M61 46h16v13H61z" fill="#dc9400"/><path d="M61 46h88v3H61z" fill="#fff0b0"/>
+      <!-- tài xế -->
+      <path d="M152 134q-3-46 8-62 7-9 20-7 13 3 15 20l-3 50z" fill="#00b14f"/><path d="M152 134q-3-46 8-62 4-5 10-7-9 26-3 69z" fill="#00803a"/>
+      <path d="M166 132q26-6 46 8l-4 38" stroke="#4a72b8" stroke-width="18" fill="none" stroke-linecap="round" stroke-linejoin="round"/><path d="M164 138q26-6 41 7l-3 31" stroke="#2f4f8a" stroke-width="6" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M198 176h18q12 2 14 10h-32z" fill="#fff"/><path d="M198 182h31l1 4h-32z" fill="#93ada0"/>
+      <path d="M178 80l20 26 34 1" stroke="#00b14f" stroke-width="14" fill="none" stroke-linecap="round" stroke-linejoin="round"/><path d="M174 84l21 27 35 2" stroke="#00803a" stroke-width="5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M234 107h16" stroke="#06301d" stroke-width="7" stroke-linecap="round"/><path d="M232 101h9q5 2 4 7-1 6-7 6h-6z" fill="#d98d5f"/>
+      <path d="M176 56h13v13q-7 5-13 0z" fill="#a85f38"/>
+      <path d="M170 44q0-16 15-17 15 1 16 15l3 7-3 2q0 11-10 13-21 0-21-20z" fill="#d98d5f"/><path d="M170 44q0-6 3-10 2 23 15 30-18-2-18-20z" fill="#a85f38"/>
+      <path d="M185 52q8 4 15-2-1 9-8 9-6-1-7-7z" fill="#fff"/><path d="M192 42q3-4 6 0" stroke="#06301d" stroke-width="2.4" fill="none" stroke-linecap="round"/>
+      <path d="M162 44q-2-28 23-29 22 1 21 24l-29 1-4 10q-9 0-11-6z" fill="#262c2e"/><path d="M162 44q-2-24 14-28-8 11-5 34-7-1-9-6z" fill="#0f1314"/><path d="M192 17q11 5 12 16l-5 1q0-10-7-17z" fill="#6d7b84"/><path d="M200 34l14 3-1 3-15 0z" fill="#06301d"/>
+      <path d="M174 48q3 14 14 16" stroke="#06301d" stroke-width="2.4" fill="none"/>
+    </g></g></g>
+  </svg>
+  <div class="mep"></div>
+</header>
+
+<main>
+<section class="giay thu" aria-labelledby="tieu-de">
+  <div id="tem" aria-hidden="true"></div>
+  <div id="thu"></div>
+  <p class="ky"><span id="ky"></span><svg viewBox="0 0 24 22" aria-hidden="true"><path fill="#d10f58" d="M12 21Q0 13 0 6 0 0 6 0q5 0 6 5 1-5 6-5 6 0 6 6 0 7-12 15z"/></svg></p>
+</section>
+<section class="giay sao">
+  <h2 id="h-sao" data-t="xinSao"></h2>
+  <div id="sao" role="group" aria-labelledby="h-sao"></div>
+  <p id="loi-sao" aria-live="polite"></p>
+  <div class="buoc"><h3 data-t="saoThat"></h3>
+  <ol id="buoc"></ol></div>
+</section>
+
+<section class="tip">
+  <div class="giay"><h2 id="h-tip" data-t="tip"></h2>
+  <p data-t="tipPhu"></p></div>
+  <div id="muc" role="group" aria-labelledby="h-tip"></div>
+  <div id="ck"></div>
+  <p class="ghi" data-t="tipGrab"></p>
+</section>
+
+<section class="giay loi-nhan" id="lien-he">
+  <h2 data-t="boQua"></h2>
+  <p data-t="boQuaPhu"></p>
+  <div id="goi"></div>
+</section>
+</main>
+
+<footer><p class="ve" data-t="tamBiet"></p>
+<p data-t="khongPhaiGrab"></p></footer>
+</div>
+
+<script src="qrcode.js?v=2"></script>
+<script src="config.js?v=9"></script>
+<script src="ngonngu.js?v=4"></script>
+<script src="co.js?v=1"></script>
+<script src="main.js?v=7"></script>
+</body>
+</html>
