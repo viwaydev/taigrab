@@ -1,7 +1,7 @@
 // CHỈ CẦN SỬA FILE NÀY. Trang công khai: ai mở cũng thấy các thông tin dưới đây.
 // Để trống bin hoặc soTaiKhoan thì ẩn phần tip, trống soDienThoai thì ẩn liên hệ, trống nhacNen thì ẩn nút nhạc.
 const CAU_HINH = {
-  ten: "Tài",
+  ten: "Linh Tài",
   nganHang: "Vietcombank",
   bin: "970436",       // mã BIN 6 số của ngân hàng
   soTaiKhoan: "0041000389938",
