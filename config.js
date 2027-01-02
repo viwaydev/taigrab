@@ -12,4 +12,6 @@ const CAU_HINH = {
   // File nhạc nền tự phát lặp lại khi mở trang (để cùng thư mục với index.html). amLuong từ 0 đến 1
   nhacNen: "nhac-nen.mp3",
   amLuong: 0.6,
+  // Link Apps Script của Google Sheet để đếm lượt bấm, để "" là tắt
+  thongKe: "https://script.google.com/macros/s/AKfycbxfWbSDhRGrRxh1320tHpJF8D5CWGCxH-GiywY0wCG6s4iPFG2DaisyRmKdt9-z21pCjg/exec",
 };
