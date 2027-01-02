@@ -41,7 +41,7 @@ function veNutNhac() {
   const dangPhat = !am.paused;
   $("canh").classList.toggle("quay", dangPhat);
   $("nut-nhac").setAttribute("aria-pressed", dangPhat);
-  $("nut-nhac").textContent = dangPhat ? T.tatNhac : T.batNhac;
+  $("nut-nhac").textContent = document.body.classList.contains("chon") ? (dangPhat ? "♪ Stop music" : "♪ Play music") : dangPhat ? T.tatNhac : T.batNhac;
 }
 am.addEventListener("play", veNutNhac);
 am.addEventListener("pause", veNutNhac);
@@ -196,9 +196,10 @@ function doiTieng(ev) {
   const ma = location.hash.slice(1), dang = !MA.includes(ma);
   L = dang ? may : ma; T = NGON_NGU[L];
   if (L === "ko" && !$("jua")) { const f = the("link"); f.id = "jua"; f.rel = "stylesheet"; f.href = "https://fonts.googleapis.com/css2?family=Black+Han+Sans&display=swap"; document.head.append(f); }
-  document.documentElement.lang = L; document.title = T.trang; document.body.className = dang ? "chon" : ""; document.querySelector(".thu").classList.remove("hien"); void document.body.offsetWidth; document.body.classList.add("vao");
+  document.documentElement.lang = L; document.title = dang ? "Hello! Xin chào!" : T.trang; document.body.className = dang ? "chon" : ""; document.querySelector(".thu").classList.remove("hien"); void document.body.offsetWidth; document.body.classList.add("vao");
   $("canh").setAttribute("aria-label", T.canh);
-  $("tieu-de").textContent = dang ? T.chon : T.camOn;
+  $("tieu-de").textContent = dang ? "Hello!\nXin chào!" : T.camOn; // màn chọn chào nhiều thứ tiếng cho ai cũng hiểu
+  if (dang) $("tieu-de").lang = "vi"; else $("tieu-de").removeAttribute("lang");
   $("doi-tieng").innerHTML = coRieng() ? CO[L] : ""; $("doi-tieng").append(the("span", T.ten)); $("doi-tieng").setAttribute("aria-label", T.doi + ": " + T.ten);
   $("loi-chao").textContent = T.chao.replace("{ten}", C.ten);
   for (const e of document.querySelectorAll("[data-t]")) e.textContent = T[e.dataset.t];

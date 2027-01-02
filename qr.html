@@ -12,12 +12,12 @@ main::before,main::after{content:"";position:absolute;left:0;right:0;height:8px;
 main::before{bottom:calc(100% - 1px);transform:scaleY(-1)}main::after{top:calc(100% - 1px);transform:scaleY(1)}
 h1{font:800 50px/1 "Fira Sans Extra Condensed","Arial Narrow",system-ui,sans-serif;margin:0 0 8px}
 #ma svg{display:block;width:100%;height:auto}
-#co{display:flex;justify-content:center;gap:9px;margin:2px 0 14px}.la-co{width:48px;height:32px;box-shadow:0 0 0 1.5px #06301d}
-p{margin:0}:lang(ko){font-family:system-ui,"Apple SD Gothic Neo","Noto Sans KR",sans-serif}
+#co{display:flex;justify-content:center;gap:9px;margin:2px 0 14px}.la-co{width:42px;height:28px;box-shadow:0 0 0 1.5px #06301d}
+p{margin:0}:lang(ko),:lang(zh){font-family:system-ui,"Apple SD Gothic Neo","Noto Sans KR","PingFang SC","Noto Sans SC",sans-serif}
 </style>
 </head>
 <body><main><h1>Quét đi, mình có lời muốn nói</h1><div id="ma"></div><div id="co"></div>
-<p lang="en">Scan me with your camera</p><p lang="ko">카메라로 스캔해 주세요</p><p lang="uk">Скануйте камерою</p><p lang="ru">Сканируйте камерой</p></main>
-<script src="qrcode.js?v=2"></script><script src="co.js?v=1"></script>
-<script>{const q=qrcode(0,"Q");q.addData("https://viwaydev.github.io/taigrab/");q.make();document.getElementById("ma").innerHTML=q.createSvgTag({cellSize:8,margin:32,scalable:true});document.getElementById("co").innerHTML=["vi","en","ko","uk","ru"].map(x=>CO[x]).join("");}</script>
+<p lang="en">Scan me with your camera</p><p lang="ko">카메라로 스캔해 주세요</p><p lang="zh">请用相机扫描</p><p lang="uk">Скануйте камерою</p><p lang="ru">Сканируйте камерой</p></main>
+<script src="qrcode.js?v=2"></script><script src="co.js?v=2"></script>
+<script>{const q=qrcode(0,"Q");q.addData("https://viwaydev.github.io/taigrab/");q.make();document.getElementById("ma").innerHTML=q.createSvgTag({cellSize:8,margin:32,scalable:true});document.getElementById("co").innerHTML=["vi","en","ko","zh","uk","ru"].map(x=>CO[x]).join("");}</script>
 </body></html>
